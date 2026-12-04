@@ -176,7 +176,7 @@
 
 - [josxha/minecraft-purpur-docker](https://github.com/josxha/minecraft-purpur-docker) - Automatic Docker builds for Minecraft Purpur server
 - [igoogolx/lux](https://github.com/igoogolx/lux) - A light desktop proxy app
-- [qier222/YesPlayMusic](https://github.com/qier222/YesPlayMusic) - A better-looking desktop music player for local files, media servers, and plugins. For macOS, Windows and Linux.
+- [qier222/YesPlayMusic](https://github.com/qier222/YesPlayMusic) - All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support.
 - [wanghongenpin/proxypin](https://github.com/wanghongenpin/proxypin) - Open source free capture HTTP(S) traffic  software ProxyPin, supporting full platform systems
 
 ## Dockerfile 
@@ -257,6 +257,7 @@
 
 ## JavaScript 
 
+- [StopBanning/toaster](https://github.com/StopBanning/toaster) - Hears whatever's playing and writes it out as live Strudel code, with visuals that move to it. The app can also rebuild a song as code from its own sounds. Free in your browser or as an app.
 - [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) - A fancy self-hosted monitoring tool
 - [unstonio/pixelgpt-24x24](https://github.com/unstonio/pixelgpt-24x24) - Tiny local text-to-24x24 pixel art model, trained on roughly 200K samples in 30 minutes on an RTX 5090.
 - [gmlarumbe/tree-sitter-systemverilog](https://github.com/gmlarumbe/tree-sitter-systemverilog) - SystemVerilog tree-sitter grammar
@@ -646,6 +647,7 @@
 
 ## Rust 
 
+- [tzfm/rustel](https://github.com/tzfm/rustel) - A native Rust engine for the Strudel pattern language
 - [wgsl-analyzer/wgsl-analyzer](https://github.com/wgsl-analyzer/wgsl-analyzer) - A language server implementation for WGSL and WESL
 - [asobi-soft/holotyp](https://github.com/asobi-soft/holotyp) - 
 - [amll-dev/amll-ttml-db](https://github.com/amll-dev/amll-ttml-db) - 作者特供给 AMLL 的 TTML 逐词歌词库，也欢迎大家前来建设本仓库
