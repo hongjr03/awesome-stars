@@ -162,7 +162,6 @@
 - [MeiK2333/github-style](https://github.com/MeiK2333/github-style) - 
 - [ryanoasis/nerd-fonts](https://github.com/ryanoasis/nerd-fonts) - Iconic font aggregator, collection, & patcher. 3,600+ icons, 50+ patched fonts: Hack, Source Code Pro, more. Glyph collections: Font Awesome, Material Design Icons, Octicons, & more
 - [Tokinx/Wing](https://github.com/Tokinx/Wing) - Simple, smooth, data-driven, responsive WordPress theme
-- [doom40k/photography-blog](https://github.com/doom40k/photography-blog) - photography blog generator - 摄影类静态博客生成器
 
 ## Clojure 
 
@@ -806,6 +805,7 @@
 - [YiNNx/cmd-wrapped](https://github.com/YiNNx/cmd-wrapped) - 👩‍💻 A CLI Tool for Command Line Insights
 - [Enter-tainer/cxx2flow](https://github.com/Enter-tainer/cxx2flow) - 将 C/C++ 代码转换成流程图 / Turn your C/C++ code into flowchart
 - [Raibows/MLinRust](https://github.com/Raibows/MLinRust) - A machine learning library in Rust from scratch.
+- [doom40k/photography-blog](https://github.com/doom40k/photography-blog) - 影迹 - 摄影类静态博客生成器
 
 ## SCSS 
 
