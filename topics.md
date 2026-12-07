@@ -1701,7 +1701,7 @@
 - [qilin512/OUC-OOP](https://github.com/qilin512/OUC-OOP) - 中国海洋大学 面向对象的程序设计 课程
 - [qilin512/OUC_CS_History](https://github.com/qilin512/OUC_CS_History) - 中国海洋大学计算机系系史
 - [lenmx/migu_music_downloader](https://github.com/lenmx/migu_music_downloader) - migu music downloader
-- [doom40k/photography-blog](https://github.com/doom40k/photography-blog) - photography blog generator - 摄影类静态博客生成器
+- [doom40k/photography-blog](https://github.com/doom40k/photography-blog) - 影迹 - 摄影类静态博客生成器
 - [MFWT/DingTalkAddLikes_E](https://github.com/MFWT/DingTalkAddLikes_E) - 钉钉直播刷赞（请合理使用）
 - [assimon/dujiaoka](https://github.com/assimon/dujiaoka) - 🦄独角数卡(自动售货系统)-开源站长自动化售货解决方案、高效、稳定、快速！🚀🚀🎉🎉
 - [tindy2013/stairspeedtest](https://github.com/tindy2013/stairspeedtest) - A small script that can test the stairs' download speed, packet loss and latency. Supports single ss/ssr/v2ray links and their subscribe links.
