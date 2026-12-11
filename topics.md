@@ -667,7 +667,6 @@
 
 ## electron 
 
-- [StopBanning/toaster](https://github.com/StopBanning/toaster) - Hears whatever's playing and writes it out as live Strudel code, with visuals that move to it. The app can also rebuild a song as code from its own sounds. Free in your browser or as an app.
 - [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) - Create polished demo videos without editing skills. Mac/Windows/Linux
 - [microsoft/playwright](https://github.com/microsoft/playwright) - Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.
 - [microsoft/vscode](https://github.com/microsoft/vscode) - Visual Studio Code
@@ -1155,6 +1154,7 @@
 
 ## music 
 
+- [StopBanning/toaster](https://github.com/StopBanning/toaster) - A music visualizer that writes what it hears as live Strudel code, with visuals that move to it. Free in your browser or as an app.
 - [tzfm/rustel](https://github.com/tzfm/rustel) - A native Rust engine for the Strudel pattern language
 - [bernsteining/scoryst](https://github.com/bernsteining/scoryst) - 🎼 Music engraving in Typst
 - [xhongc/music-tag-web](https://github.com/xhongc/music-tag-web) - 音乐标签编辑器，可编辑本地音乐文件的元数据, 音乐刮削。（Editable local music file metadata.）
@@ -1747,7 +1747,6 @@
 
 ## pixel-art 
 
-- [StopBanning/toaster](https://github.com/StopBanning/toaster) - Hears whatever's playing and writes it out as live Strudel code, with visuals that move to it. The app can also rebuild a song as code from its own sounds. Free in your browser or as an app.
 - [unstonio/pixelgpt-24x24](https://github.com/unstonio/pixelgpt-24x24) - Tiny local text-to-24x24 pixel art model, trained on roughly 200K samples in 30 minutes on an RTX 5090.
 
 ## portfolio 
