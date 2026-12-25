@@ -646,6 +646,7 @@
 
 ## Rust 
 
+- [rumu-dev/rumu](https://github.com/rumu-dev/rumu) - 
 - [tzfm/rustel](https://github.com/tzfm/rustel) - A native Rust engine for the Strudel pattern language
 - [wgsl-analyzer/wgsl-analyzer](https://github.com/wgsl-analyzer/wgsl-analyzer) - A language server implementation for WGSL and WESL
 - [asobi-soft/holotyp](https://github.com/asobi-soft/holotyp) - 
