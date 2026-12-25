@@ -1261,6 +1261,7 @@
 
 ## others 
 
+- [rumu-dev/rumu](https://github.com/rumu-dev/rumu) - 
 - [wgsl-analyzer/wgsl-analyzer](https://github.com/wgsl-analyzer/wgsl-analyzer) - A language server implementation for WGSL and WESL
 - [jesscarter/mproton](https://github.com/jesscarter/mproton) - Run Windows Steam games on Apple Silicon Macs, the way Proton runs them on Linux (experimental)
 - [asobi-soft/holotyp](https://github.com/asobi-soft/holotyp) - 
